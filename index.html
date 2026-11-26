@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FRAME — a sample premium smartphone store website concept.">
+<title>FRAME — The Phone Edit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">COMPLIMENTARY DELIVERY ON ORDERS OVER 250 OMR <span>✦</span> SAMPLE STORE CONCEPT</div>
+<header class="header">
+  <a class="logo" href="#"><span class="logo-mark">F.</span> FRAME</a>
+  <nav class="nav"><a href="#shop">Shop</a><a href="#why">Why FRAME</a><a href="#support">Support</a></nav>
+  <div class="header-actions"><button class="icon-btn search-toggle" aria-label="Search">⌕</button><button class="cart-btn" id="cartOpen">BAG <span id="cartCount">0</span></button><button class="menu-toggle" id="menuToggle">☰</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><i></i> THE PHONE EDIT / 2026</div>
+    <h1>Find your<br><em>next</em> iPhone.</h1>
+    <p>Good tech. Great taste. Discover the iPhone lineup, picked for the way you live, work and create.</p>
+    <div class="hero-buttons"><a class="button button-dark" href="#shop">Explore iPhones <span>↗</span></a><a class="text-link" href="#why">Why shop with us <span>→</span></a></div>
+    <div class="hero-note"><b>01 / 04</b><span></span> A better way to upgrade.</div>
+  </div>
+  <div class="hero-visual"><div class="visual-tag">NEW ARRIVALS <b>↗</b></div><div class="hero-orbit"></div><img src="assets/iphone-17-pro.svg" alt="Illustrated premium smartphone product render" class="hero-phone"><div class="float-card"><span>THE LATEST</span><b>iPhone 17 Pro</b><small>Made for the moment.</small></div><div class="visual-index">FRAME / OBJECTS OF DESIRE</div></div>
+</section>
+<section class="trust-strip"><div><b>✳</b> Carefully selected devices</div><div><b>↗</b> Straightforward shopping</div><div><b>◈</b> Support that stays with you</div></section>
+<section class="shop section" id="shop">
+  <div class="section-heading"><div><div class="eyebrow">01 / THE COLLECTION</div><h2>Pick your <em>upgrade.</em></h2></div><p>Explore the lineup. Find the one that feels like you.</p></div>
+  <div class="shop-tools"><div class="filters"><button class="filter active" data-filter="all">All iPhones</button><button class="filter" data-filter="pro">Pro models</button><button class="filter" data-filter="everyday">Everyday</button></div><label class="search-box">⌕ <input id="productSearch" placeholder="Search models..." aria-label="Search models"></label></div>
+  <div class="products" id="products">
+    <article class="product-card" data-category="pro" data-name="iphone 17 pro"><div class="product-image"><span class="pill">NEW</span><img src="assets/iphone-17-pro.svg" alt="iPhone 17 Pro concept render"></div><div class="product-info"><div><h3>iPhone 17 Pro</h3><p>Pro power. Refined design.</p></div><strong>From 489 OMR</strong></div><div class="product-bottom"><span>256GB · Titanium finish</span><button class="add-btn" data-name="iPhone 17 Pro" data-price="489">Add to bag <b>+</b></button></div></article>
+    <article class="product-card" data-category="everyday" data-name="iphone 16"><div class="product-image"><span class="pill">POPULAR</span><img src="assets/iphone-16.svg" alt="iPhone 16 concept render"></div><div class="product-info"><div><h3>iPhone 16</h3><p>Everything you need. And more.</p></div><strong>From 329 OMR</strong></div><div class="product-bottom"><span>128GB · Blue finish</span><button class="add-btn" data-name="iPhone 16" data-price="329">Add to bag <b>+</b></button></div></article>
+    <article class="product-card" data-category="pro" data-name="iphone 16 pro max"><div class="product-image"><span class="pill">BIG SCREEN</span><img src="assets/iphone-16-pro-max.svg" alt="iPhone 16 Pro Max concept render"></div><div class="product-info"><div><h3>iPhone 16 Pro Max</h3><p>Big screen. Bigger possibilities.</p></div><strong>From 429 OMR</strong></div><div class="product-bottom"><span>256GB · Desert finish</span><button class="add-btn" data-name="iPhone 16 Pro Max" data-price="429">Add to bag <b>+</b></button></div></article>
+    <article class="product-card" data-category="everyday" data-name="iphone 15"><div class="product-image"><span class="pill">SMART PICK</span><img src="assets/iphone-15.svg" alt="iPhone 15 concept render"></div><div class="product-info"><div><h3>iPhone 15</h3><p>All the essentials, beautifully done.</p></div><strong>From 249 OMR</strong></div><div class="product-bottom"><span>128GB · Pink finish</span><button class="add-btn" data-name="iPhone 15" data-price="249">Add to bag <b>+</b></button></div></article>
+  </div><p class="demo-disclaimer">Demo concept only. Product names, imagery and prices are illustrative and do not represent live stock or an authorised Apple reseller.</p>
+</section>
+<section class="feature section" id="why"><div class="feature-image"><div class="feature-stamp">THE FRAME<br>STANDARD <span>✳</span></div><div class="feature-lines"></div><div class="feature-caption">LESS SCROLLING. BETTER CHOICES.</div></div><div class="feature-copy"><div class="eyebrow">02 / THE DIFFERENCE</div><h2>Buying a phone<br>should feel <em>easy.</em></h2><p>No confusing jargon. No endless searching. Just a clean way to compare your options and choose your next device with confidence.</p><div class="feature-points"><div><b>01</b><span><strong>Curated lineup</strong><small>A focused selection of popular models.</small></span></div><div><b>02</b><span><strong>Clear information</strong><small>Key details presented without the clutter.</small></span></div><div><b>03</b><span><strong>Human support</strong><small>Help when you need a hand choosing.</small></span></div></div><a class="text-link" href="#support">Meet the FRAME approach <span>→</span></a></div></section>
+
+<section class="viewer-section section" id="3d-view">
+  <div class="section-heading">
+    <div><div class="eyebrow">04 / PRODUCT IN 3D</div><h2>See every <em>angle.</em></h2></div>
+    <p>Drag to rotate. Explore the front, back and sides of your next iPhone.</p>
+  </div>
+  <div class="viewer-shell">
+    <div class="viewer-stage" id="phone3dStage">
+      <div class="viewer-loading" id="viewerLoading">PREPARING 3D MODEL...</div>
+      <canvas id="phone3dCanvas" aria-label="Interactive 3D smartphone model"></canvas>
+      <div class="viewer-hint">↔ DRAG TO ROTATE · SCROLL TO ZOOM</div>
+      <div class="viewer-side-label">360° PRODUCT VIEW</div>
+    </div>
+    <div class="viewer-controls">
+      <div><span class="eyebrow">SELECT MODEL</span><div class="model-options">
+        <button class="model-option active" data-model="17pro">iPhone 17 Pro</button>
+        <button class="model-option" data-model="16">iPhone 16</button>
+        <button class="model-option" data-model="16promax">iPhone 16 Pro Max</button>
+        <button class="model-option" data-model="15">iPhone 15</button>
+      </div></div>
+      <div><span class="eyebrow">FINISH</span><div class="finish-options">
+        <button class="finish-option active" data-finish="natural" aria-label="Natural titanium"></button>
+        <button class="finish-option blue" data-finish="blue" aria-label="Blue"></button>
+        <button class="finish-option dark" data-finish="dark" aria-label="Dark"></button>
+        <button class="finish-option sand" data-finish="sand" aria-label="Sand"></button>
+      </div></div>
+      <p class="viewer-disclaimer">Interactive 3D concept model for demonstration. Not an exact manufacturer CAD model.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta section" id="support"><div class="eyebrow">03 / YOUR NEXT MOVE</div><h2>Ready for a<br><em>new perspective?</em></h2><p>Questions about a model? This demo store is ready to be customised for a real phone shop.</p><a class="button button-light" href="mailto:hello@framemobile.example">Talk to the store <span>↗</span></a><div class="cta-orb"></div></section>
+</main>
+<footer class="footer"><a class="logo" href="#"><span class="logo-mark">F.</span> FRAME</a><span>THE PHONE EDIT / SAMPLE WEBSITE CONCEPT</span><span>© 2026 FRAME. DEMO ONLY.</span></footer>
+<div class="cart-overlay" id="cartOverlay"><div class="cart-panel"><div class="cart-head"><h3>Your bag <span id="bagCount">(0)</span></h3><button id="cartClose" aria-label="Close bag">✕</button></div><div id="cartItems" class="cart-items"><p class="empty">Your bag is looking fresh. Add an iPhone to get started.</p></div><div class="cart-total"><span>Estimated total</span><b id="cartTotal">0 OMR</b></div><button class="checkout" id="checkout">Continue <span>→</span></button><small class="cart-note">Demo interaction only — no payment is collected.</small></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+<script src="script.js"></script>
+</body></html>
