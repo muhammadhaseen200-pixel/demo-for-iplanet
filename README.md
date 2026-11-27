@@ -1,15 +1,20 @@
-# FRAME — Phone Store Demo
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A responsive sample storefront concept for a phone shop.
+# Run and deploy your AI Studio app
 
-## Files
-- `index.html` — page structure
-- `style.css` — responsive visual design
-- `script.js` — product filters, search and demo shopping bag
-- `assets/` — original vector smartphone product illustrations
+This contains everything you need to run your app locally.
 
-## Run
-Open `index.html` in a browser, or upload all files and the `assets` folder to a static host such as GitHub Pages / Cloudflare Pages.
+View your app in AI Studio: https://ai.studio/apps/a3b0a7f2-94fc-427a-9ebc-7c6a36f389ba
 
-## Important
-This is a frontend demo only. Product names, illustrations and prices are illustrative. It is not an official Apple website or an authorised Apple reseller. There is no live inventory, backend, payment processing or order system. Replace all demo content and connect a secure backend/payment provider before real business use.
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
